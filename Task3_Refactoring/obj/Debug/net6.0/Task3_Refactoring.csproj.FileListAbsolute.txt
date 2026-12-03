@@ -1,0 +1,14 @@
+D:\Уник\OOP\Экзамен\Варіант 2\Task3_Refactoring\bin\Debug\net6.0\Task3_Refactoring.exe
+D:\Уник\OOP\Экзамен\Варіант 2\Task3_Refactoring\bin\Debug\net6.0\Task3_Refactoring.deps.json
+D:\Уник\OOP\Экзамен\Варіант 2\Task3_Refactoring\bin\Debug\net6.0\Task3_Refactoring.runtimeconfig.json
+D:\Уник\OOP\Экзамен\Варіант 2\Task3_Refactoring\bin\Debug\net6.0\Task3_Refactoring.dll
+D:\Уник\OOP\Экзамен\Варіант 2\Task3_Refactoring\bin\Debug\net6.0\Task3_Refactoring.pdb
+D:\Уник\OOP\Экзамен\Варіант 2\Task3_Refactoring\obj\Debug\net6.0\Task3_Refactoring.GeneratedMSBuildEditorConfig.editorconfig
+D:\Уник\OOP\Экзамен\Варіант 2\Task3_Refactoring\obj\Debug\net6.0\Task3_Refactoring.AssemblyInfoInputs.cache
+D:\Уник\OOP\Экзамен\Варіант 2\Task3_Refactoring\obj\Debug\net6.0\Task3_Refactoring.AssemblyInfo.cs
+D:\Уник\OOP\Экзамен\Варіант 2\Task3_Refactoring\obj\Debug\net6.0\Task3_Refactoring.csproj.CoreCompileInputs.cache
+D:\Уник\OOP\Экзамен\Варіант 2\Task3_Refactoring\obj\Debug\net6.0\Task3_Refactoring.dll
+D:\Уник\OOP\Экзамен\Варіант 2\Task3_Refactoring\obj\Debug\net6.0\refint\Task3_Refactoring.dll
+D:\Уник\OOP\Экзамен\Варіант 2\Task3_Refactoring\obj\Debug\net6.0\Task3_Refactoring.pdb
+D:\Уник\OOP\Экзамен\Варіант 2\Task3_Refactoring\obj\Debug\net6.0\Task3_Refactoring.genruntimeconfig.cache
+D:\Уник\OOP\Экзамен\Варіант 2\Task3_Refactoring\obj\Debug\net6.0\ref\Task3_Refactoring.dll

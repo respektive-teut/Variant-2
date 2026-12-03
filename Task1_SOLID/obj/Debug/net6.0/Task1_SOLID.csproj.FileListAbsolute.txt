@@ -1,0 +1,14 @@
+D:\Уник\OOP\Экзамен\Варіант 2\Task1_SOLID\bin\Debug\net6.0\Task1_SOLID.exe
+D:\Уник\OOP\Экзамен\Варіант 2\Task1_SOLID\bin\Debug\net6.0\Task1_SOLID.deps.json
+D:\Уник\OOP\Экзамен\Варіант 2\Task1_SOLID\bin\Debug\net6.0\Task1_SOLID.runtimeconfig.json
+D:\Уник\OOP\Экзамен\Варіант 2\Task1_SOLID\bin\Debug\net6.0\Task1_SOLID.dll
+D:\Уник\OOP\Экзамен\Варіант 2\Task1_SOLID\bin\Debug\net6.0\Task1_SOLID.pdb
+D:\Уник\OOP\Экзамен\Варіант 2\Task1_SOLID\obj\Debug\net6.0\Task1_SOLID.GeneratedMSBuildEditorConfig.editorconfig
+D:\Уник\OOP\Экзамен\Варіант 2\Task1_SOLID\obj\Debug\net6.0\Task1_SOLID.AssemblyInfoInputs.cache
+D:\Уник\OOP\Экзамен\Варіант 2\Task1_SOLID\obj\Debug\net6.0\Task1_SOLID.AssemblyInfo.cs
+D:\Уник\OOP\Экзамен\Варіант 2\Task1_SOLID\obj\Debug\net6.0\Task1_SOLID.csproj.CoreCompileInputs.cache
+D:\Уник\OOP\Экзамен\Варіант 2\Task1_SOLID\obj\Debug\net6.0\Task1_SOLID.dll
+D:\Уник\OOP\Экзамен\Варіант 2\Task1_SOLID\obj\Debug\net6.0\refint\Task1_SOLID.dll
+D:\Уник\OOP\Экзамен\Варіант 2\Task1_SOLID\obj\Debug\net6.0\Task1_SOLID.pdb
+D:\Уник\OOP\Экзамен\Варіант 2\Task1_SOLID\obj\Debug\net6.0\Task1_SOLID.genruntimeconfig.cache
+D:\Уник\OOP\Экзамен\Варіант 2\Task1_SOLID\obj\Debug\net6.0\ref\Task1_SOLID.dll

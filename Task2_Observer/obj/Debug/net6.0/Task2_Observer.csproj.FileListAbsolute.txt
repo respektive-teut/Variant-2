@@ -1,0 +1,14 @@
+D:\Уник\OOP\Экзамен\Варіант 2\Task2_Observer\bin\Debug\net6.0\Task2_Observer.exe
+D:\Уник\OOP\Экзамен\Варіант 2\Task2_Observer\bin\Debug\net6.0\Task2_Observer.deps.json
+D:\Уник\OOP\Экзамен\Варіант 2\Task2_Observer\bin\Debug\net6.0\Task2_Observer.runtimeconfig.json
+D:\Уник\OOP\Экзамен\Варіант 2\Task2_Observer\bin\Debug\net6.0\Task2_Observer.dll
+D:\Уник\OOP\Экзамен\Варіант 2\Task2_Observer\bin\Debug\net6.0\Task2_Observer.pdb
+D:\Уник\OOP\Экзамен\Варіант 2\Task2_Observer\obj\Debug\net6.0\Task2_Observer.GeneratedMSBuildEditorConfig.editorconfig
+D:\Уник\OOP\Экзамен\Варіант 2\Task2_Observer\obj\Debug\net6.0\Task2_Observer.AssemblyInfoInputs.cache
+D:\Уник\OOP\Экзамен\Варіант 2\Task2_Observer\obj\Debug\net6.0\Task2_Observer.AssemblyInfo.cs
+D:\Уник\OOP\Экзамен\Варіант 2\Task2_Observer\obj\Debug\net6.0\Task2_Observer.csproj.CoreCompileInputs.cache
+D:\Уник\OOP\Экзамен\Варіант 2\Task2_Observer\obj\Debug\net6.0\Task2_Observer.dll
+D:\Уник\OOP\Экзамен\Варіант 2\Task2_Observer\obj\Debug\net6.0\refint\Task2_Observer.dll
+D:\Уник\OOP\Экзамен\Варіант 2\Task2_Observer\obj\Debug\net6.0\Task2_Observer.pdb
+D:\Уник\OOP\Экзамен\Варіант 2\Task2_Observer\obj\Debug\net6.0\Task2_Observer.genruntimeconfig.cache
+D:\Уник\OOP\Экзамен\Варіант 2\Task2_Observer\obj\Debug\net6.0\ref\Task2_Observer.dll
